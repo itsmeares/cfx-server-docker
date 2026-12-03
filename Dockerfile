@@ -4,8 +4,8 @@ ARG ALPINE_VERSION=3.22
 
 FROM alpine:${ALPINE_VERSION} AS download
 
-ARG CFX_ARTIFACT_URL=https://cfx-downloads.akamaized.net/prod/01a1c6b2-b23a-7ca9-868f-c022b697ced2/cfx-server_linux_x64.tar.xz
-ARG CFX_ARTIFACT_SHA256=b3dcef4bae3ced92b49e20498b7ea7193ee451cfa31f9f07210bfb52bc2df076
+ARG CFX_ARTIFACT_URL=https://cfx-downloads.akamaized.net/prod/01a2328d-fcd1-7cda-8271-619fb3f4e7e6/cfx-server_linux_x64.tar.xz
+ARG CFX_ARTIFACT_SHA256=61d4fc4ca9a3d7401c804a1bf95da50e600e6a201f1ba31146307dec5429d47c
 
 RUN apk add --no-cache ca-certificates curl xz \
     && curl -fsSL "${CFX_ARTIFACT_URL}" -o /tmp/cfx-server.tar.xz \
